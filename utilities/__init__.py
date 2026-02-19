@@ -1,0 +1,2 @@
+class ReadProperties:
+    pass
